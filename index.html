@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Khéweul Lou</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+.hero {
+  background: url("images/tof1.jpg") center/cover no-repeat;
+  height: 100vh;
+  position: relative;
+}
+.hero::before {
+  content:"";
+  position:absolute;
+  inset:0;
+  background: rgba(0,0,0,0.5);
+}
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+.price {
+  position:absolute;
+  top:10px;
+  right:10px;
+  background:#e67e22;
+  color:#fff;
+  padding:5px 10px;
+  border-radius:20px;
+  font-size:14px;
+}
+</style>
+</head>
+
+<body id="accueil">
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-white shadow-sm fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">Khéweul lou</a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link" href="#accueil">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link" href="#plats">Nos Plats</a></li>
+        <li class="nav-item"><a class="nav-link" href="#cafe">Café Touba</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+      <a class="btn btn-warning text-white">Commandant</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero d-flex align-items-center text-white">
+  <div class="container text-center hero-content">
+    <h1 class="fw-bold">Saveurs du Sénégal</h1>
+    <p>Plats traditionnels faits maison</p>
+    <a href="plats.html" class="btn btn-warning me-2">Voir le menu</a>
+    <a href="#" class="btn btn-light">Commandant</a>
+  </div>
+</section>
+
+<!-- SAVEURS DU SENEGAL -->
+<section class="py-5 text-center">
+  <div class="container">
+    <span class="text-success fw-semibold">Nos Spécialités</span>
+
+    <h2 class="fw-bold mt-2">
+      Saveurs du <span class="text-warning">Sénégal</span>
+    </h2>
+
+    <p class="text-muted mt-3">
+      Découvrez nos plats traditionnels préparés selon les recettes authentiques<br>
+      transmises de génération en génération.
+    </p>
+  </div>
+</section>
+
+<section id="plats" class="py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center fw-bold mb-5">Nos Spécialités</h2>
+
+        <div class="row g-4">
+
+            <!-- THIEBOUDIENNE -->
+            <div class="col-md-3">
+                <div class="card h-100 shadow-sm border-0">
+                    <div class="position-relative">
+                        <img src="images/tof2.jpg" class="card-img-top rounded-top" alt="Thiéboudienne">
+                        <span class="badge bg-warning text-dark position-absolute top-0 end-0 m-2">
+                            15,90 €
+                        </span>
+                    </div>
+                    <div class="card-body">
+                        <div class="text-warning mb-2">
+                            ★★★★★ <span class="text-muted">(5.0)</span>
+                        </div>
+                        <h5 class="card-title fw-bold">Thiéboudienne</h5>
+                        <p class="card-text">
+                            Le plat national sénégalais : riz au poisson avec légumes et sauce.
+                        </p>
+                    </div>
+                    <div class="card-footer bg-white border-0">
+                        <a href="#contact" class="btn btn-warning w-100">
+                            Commandant
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MAFE -->
+            <div class="col-md-3">
+                <div class="card h-100 shadow-sm border-0">
+                    <div class="position-relative">
+                        <img src="images/tof3.jpg" class="card-img-top rounded-top" alt="Mafé">
+                        <span class="badge bg-warning text-dark position-absolute top-0 end-0 m-2">
+                            14,50 €
+                        </span>
+                    </div>
+                    <div class="card-body">
+                        <div class="text-warning mb-2">
+                            ★★★★★ <span class="text-muted">(5.0)</span>
+                        </div>
+                        <h5 class="card-title fw-bold">Mafé</h5>
+                        <p class="card-text">
+                            Ragoût de viande mijoté dans une sauce onctueuse à l’arachide.
+                        </p>
+                    </div>
+                    <div class="card-footer bg-white border-0">
+                        <a href="#contact" class="btn btn-warning w-100">
+                            Commandant
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- YASSA -->
+            <div class="col-md-3">
+                <div class="card h-100 shadow-sm border-0">
+                    <div class="position-relative">
+                        <img src="images/tof4.jpg" class="card-img-top rounded-top" alt="Yassa Poulet">
+                        <span class="badge bg-warning text-dark position-absolute top-0 end-0 m-2">
+                            13,90 €
+                        </span>
+                    </div>
+                    <div class="card-body">
+                        <div class="text-warning mb-2">
+                            ★★★★★ <span class="text-muted">(5.0)</span>
+                        </div>
+                        <h5 class="card-title fw-bold">Yassa Poulet</h5>
+                        <p class="card-text">
+                            Poulet mariné au citron avec oignons caramélisés et moutarde.
+                        </p>
+                    </div>
+                    <div class="card-footer bg-white border-0">
+                        <a href="#contact" class="btn btn-warning w-100">
+                            Commandant
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DOMODA -->
+            <div class="col-md-3">
+                <div class="card h-100 shadow-sm border-0">
+                    <div class="position-relative">
+                        <img src="images/tof6.jpg" class="card-img-top rounded-top" alt="Domoda">
+                        <span class="badge bg-warning text-dark position-absolute top-0 end-0 m-2">
+                            14,90 €
+                        </span>
+                    </div>
+                    <div class="card-body">
+                        <div class="text-warning mb-2">
+                            ★★★★☆ <span class="text-muted">(4.0)</span>
+                        </div>
+                        <h5 class="card-title fw-bold">Domoda</h5>
+                        <p class="card-text">
+                            Viande en sauce tomate épaisse, spécialité populaire au Sénégal.
+                        </p>
+                    </div>
+                    <div class="card-footer bg-white border-0">
+                        <a href="#contact" class="btn btn-warning w-100">
+                            Commandant
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CAFÉ TOUBA -->
+<section id="cafe" class="py-5 bg-light">
+    <div class="container">
+        <div class="row align-items-center g-4">
+
+            <!-- IMAGE -->
+            <div class="col-md-6">
+                <img src="images/tof5.jpg" class="img-fluid rounded" alt="Café Touba">
+            </div>
+
+            <!-- TEXTE -->
+            <div class="col-md-6">
+                <span class="badge bg-success mb-2">Boisson Traditionnelle</span>
+
+                <h2 class="fw-bold">
+                    Café <span class="text-warning">Touba</span>
+                </h2>
+
+                <p>
+                    Découvrez le légendaire Café Touba, une boisson emblématique du Sénégal.
+                    Préparé selon la tradition avec du poivre de Selim (djar) et des clous de girofle,
+                    ce café épicé vous transporte au cœur de Touba.
+                </p>
+
+                <ul class="list-unstyled">
+                    <li>✔ Café 100% arabica torréfié artisanalement</li>
+                    <li>✔ Épices traditionnelles : djar et clous de girofle</li>
+                    <li>✔ Préparation authentique à la sénégalaise</li>
+                    <li>✔ Servi chaud avec ou sans lait</li>
+                </ul>
+
+                <p class="fw-bold fs-5">
+                    <span class="text-warning">2,50 €</span>
+                    <span class="mx-2">|</span>
+                    <span class="text-warning">3,50 €</span>
+                    <span class="mx-2">|</span>
+                    <span class="text-success">5,00 €</span>
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+ <section id="contact" class="py-5 bg-light">
+<footer class="bg-dark text-white py-4">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-4">
+        <h5>Khéweul lou</h5>
+        <p>Restaurant sénégalais authentique</p>
+      </div>
+      <div class="col-md-4">
+        <h5>Liens rapides</h5>
+        <ul class="list-unstyled">
+          <li><a href="index.html" class="text-white">Accueil</a></li>
+          <li><a href="plats.html" class="text-white">Nos Plats</a></li>
+          <li><a href="cafe.html" class="text-white">Café Touba</a></li>
+          <li><a href="contact.html" class="text-white">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <h5>Contact</h5>
+        <p>Dakar, Sénégal</p>
+        <p>+221 78 447 77 11</p>
+        <p>oog.gaye@gmail.com</p>
+      </div>
+    </div>
+    <hr>
+    <p class="text-center mb-0">© 2026 Khéweul lou</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
